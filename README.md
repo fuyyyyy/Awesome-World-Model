@@ -2,6 +2,10 @@
 
 A reading list of **272 papers and research resources** on world models for embodied intelligence, accompanying **Diagnosing Failures in World Models for Embodied Intelligence: A Survey**.
 
+<p align="center">
+  <img src="assets/survey-overview.png" alt="Survey overview: state representation, action grounding, task objectives, and closed-loop integration, examined through modeling strategies, failure diagnosis, and reliability boundaries." width="100%">
+</p>
+
 **Updated: November 28, 2026.** The list covers the 259 references in the November 27 manuscript and retains 13 additional readings from earlier versions.
 
 The survey connects **modeling strategies, failure diagnosis, and reliability boundaries** across four analytical perspectives. It examines how errors in states, action responses, and task evaluation propagate through rollouts and affect planning and policy learning, using published evidence and targeted diagnostic experiments.
